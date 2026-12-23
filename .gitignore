@@ -1,0 +1,14 @@
+# Do not commit local credentials, exports or diagnostic data.
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.dmp
+*.evtx
+*.log
+raw/
+jira-raw/
+exports/
+.DS_Store
+Thumbs.db
